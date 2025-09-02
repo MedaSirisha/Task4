@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Personal Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <nav>
+      <ul>
+        <li><a href="#" onclick="showSection('about')">About</a></li>
+        <li><a href="#" onclick="showSection('projects')">Projects</a></li>
+        <li><a href="#" onclick="showSection('contact')">Contact</a></li>
+      </ul>
+    </nav>
+    <h1>My Personal Portfolio</h1>
+  </header>
+
+  <section id="about">
+    <div class="about-box">
+      <h2>About Me</h2>
+      <p>Hello! I'm a passionate web developer skilled in HTML, CSS, and JavaScript. </p>
+    </div>
+  </section>
+
+  <section id="projects" class="hidden">
+    <h2>My Projects</h2>
+    <button onclick="showSection('todoSection')">To-Do List App</button>
+    <button onclick="showSection('products')">Product Listing Page</button>
+  </section>
+
+  <section id="todoSection" class="hidden">
+    <h2>To-Do List App</h2>
+    <input type="text" id="taskInput" placeholder="Add new task">
+    <button onclick="addTask()">Add</button>
+    <ul id="taskList"></ul>
+    <button onclick="showSection('projects')">Back to Projects</button>
+  </section>
+
+  <section id="products" class="hidden">
+    <h2>Product Listing</h2>
+    <label>Sort by Cost: </label>
+    <select id="sortSelect" onchange="sortProducts()">
+      <option value="low-high">Low to High</option>
+      <option value="high-low">High to Low</option>
+    </select>
+
+    <label>Filter by Category: </label>
+    <select id="filterSelect" onchange="filterProducts()">
+      <option value="all">All</option>
+      <option value="Electronics">Electronics</option>
+      <option value="Accessories">Accessories</option>
+      <option value="Home">Home</option>
+    </select>
+
+    <div id="productContainer"></div>
+    <button onclick="showSection('projects')">Back to Projects</button>
+  </section>
+
+  <section id="contact" class="hidden">
+    <div class="contact-box">
+      <h2>Contact Me</h2>
+      <form id="contactForm">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message" required></textarea>
+        <button type="submit">Send</button>
+      </form>
+      <p class="success" id="successMessage"></p>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

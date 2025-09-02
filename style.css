@@ -1,0 +1,140 @@
+/* General */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+header {
+  background: #4b0082;
+  color: #fff;
+  padding: 10px;
+  text-align: center;
+}
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 0;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+section {
+  padding: 40px;
+  text-align: center;
+}
+
+/* About Box */
+.about-box {
+  background: #fff;
+  border: 2px solid #4b0082;
+  border-radius: 12px;
+  padding: 30px;
+  max-width: 600px;
+  margin: 60px auto;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+/* Projects */
+#projects {
+  background: #111;
+  color: #fff;
+  min-height: 100vh;
+}
+#projects h2 {
+  color: #ffd700;
+}
+
+/* Contact */
+#contact {
+  background: #fff;
+}
+.contact-box {
+  max-width: 600px;
+  margin: 60px auto;
+  padding: 30px;
+  border: 2px solid #080808;
+  border-radius: 10px;
+  background: #f9f9f9;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+form input, form textarea {
+  display: block;
+  width: 80%;
+  margin: 10px auto;
+  padding: 10px;
+}
+form button {
+  background: #4b0082;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  border-radius: 6px;
+  font-weight: bold;
+}
+form button:hover {
+  background: #ffd700;
+  color: #000;
+}
+.success {
+  margin-top: 15px;
+  color: green;
+  font-weight: bold;
+}
+
+/* Buttons */
+button {
+  margin: 10px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background: #4b0082;
+  color: white;
+  font-weight: bold;
+}
+button:hover {
+  background: #ffd700;
+  color: #000;
+}
+
+/* To-Do List */
+#taskList {
+  list-style: none;
+  padding: 0;
+}
+#taskList li {
+  background: #eaeaea;
+  margin: 5px auto;
+  padding: 10px;
+  border-radius: 6px;
+  width: 200px;
+  cursor: pointer;
+}
+
+/* Products */
+#productContainer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+.product-card {
+  border: 1px solid #1a1a1b;
+  padding: 15px;
+  border-radius: 8px;
+  width: 200px;
+  background: #4b0082;
+  color: #fff;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* Hide/Show Sections */
+.hidden {
+  display: none;
+}
